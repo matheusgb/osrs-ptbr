@@ -176,8 +176,9 @@ Aviso: aplique as traduções antes de rodar `cobertura.py` de novo. O
 Mensagens do chat e alguns textos de missão vêm do servidor do jogo e não estão em
 nenhuma fonte pública. Para esses, o plugin anota sozinho cada texto que aparece em
 inglês, em `%USERPROFILE%\.runelite\osrs-translate-ptbr\sem-traducao.jsonl` (opção
-"Registrar textos sem tradução", ligada por padrão). O chat de jogadores, o overlay de
-chat e as listas de amigos e clã nunca entram.
+"Registrar textos sem tradução", ligada por padrão). O chat de jogadores, o chat
+privado, o overlay de chat, as listas de amigos e clã e as interfaces abertas na tela de
+login nunca entram. A tela de boas-vindas entra.
 
 1. Jogue normalmente.
 2. Importe o registro dentro de `ferramentas/wiki`:

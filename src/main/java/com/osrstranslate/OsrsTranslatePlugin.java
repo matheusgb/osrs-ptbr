@@ -56,6 +56,8 @@ import java.util.regex.Pattern;
 )
 public class OsrsTranslatePlugin extends Plugin {
     private static final int CHATBOX_UNIVERSE = 162;
+    /** Chat privado separado. */
+    private static final int PM_CHAT = 163;
     private static final int DIALOG_MESSAGE = 229;
     private static final int CHAT_OVERLAY = 263;
     private static final int PLAYER_DESIGN = 679;
@@ -133,7 +135,7 @@ public class OsrsTranslatePlugin extends Plugin {
             }
         }
         ids.addAll(Set.of(
-            CHATBOX_UNIVERSE, CHAT_OVERLAY, PLAYER_DESIGN, TUTORIAL_PLAYER_EXPERIENCE,
+            CHATBOX_UNIVERSE, PM_CHAT, CHAT_OVERLAY, PLAYER_DESIGN, TUTORIAL_PLAYER_EXPERIENCE,
             TUTORIAL_DISPLAY_NAME, CLUE_SCROLL_TEXT, WELCOME_SCREEN, MACRO_MIME_EMOTES, CRAFTING_GOLD
         ));
         return Collections.unmodifiableSet(ids);
@@ -644,6 +646,11 @@ public class OsrsTranslatePlugin extends Plugin {
         if (widget == null) {
             return;
         }
+        // Mensagem de jogador: o chat pode vir aninhado na interface que está em tradução.
+        int widgetGroup = WidgetUtil.componentToInterface(widget.getId());
+        if (widgetGroup == CHATBOX_UNIVERSE || widgetGroup == PM_CHAT) {
+            return;
+        }
 
         String text = widget.getText();
         if (text != null && !text.isEmpty()) {
@@ -739,9 +746,11 @@ public class OsrsTranslatePlugin extends Plugin {
             // A mesma frase pode estar no JSON de outra área (fala mostrada como mensagem).
             translation = state.findInOtherDomains(domainForInterface(interfaceId), lookup);
         }
-        // A chatbox e o overlay do chat mostram mensagens de jogadores: não entram no registro.
-        // Hoje a chatbox só chegava aqui como interface de login; a guarda fica como defesa.
-        if (translation == null && interfaceId != CHAT_OVERLAY && interfaceId != CHATBOX_UNIVERSE) {
+        // O overlay do chat mostra mensagens de jogadores: não entra no registro.
+        // No logout as abas do jogo ainda estão abertas e entram como interface de login, com
+        // nomes de jogadores e chat privado: só a tela de boas-vindas é registrada.
+        boolean staleInterface = loginInterfaceGroups.contains(interfaceId) && interfaceId != WELCOME_SCREEN;
+        if (translation == null && interfaceId != CHAT_OVERLAY && !staleInterface) {
             recordMissing(domainForInterface(interfaceId), lookup);
         }
 

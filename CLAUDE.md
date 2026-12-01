@@ -44,9 +44,10 @@ Os termos que ficam em inglês estão em `traducoes/glossario.json` (gerado) e
 
 ## Regras que não se quebram
 
-- **Privacidade do registro:** `MissingTextLog` nunca grava o chat de jogadores, o overlay
-  de chat (grupo 263) nem as listas de amigos e clã. Ao mexer em `recordMissing`, mantenha
-  essas exclusões.
+- **Privacidade do registro:** `MissingTextLog` nunca grava o chat de jogadores (grupo 162),
+  o chat privado (grupo 163), o overlay de chat (grupo 263), as listas de amigos e clã nem
+  as interfaces em `loginInterfaceGroups`, exceto a tela de boas-vindas (grupo 378). Ao
+  mexer em `recordMissing` ou `translateWidget`, mantenha essas exclusões.
 - **OSRS Wiki:** uma requisição por vez, com 8 a 12 s de pausa e User-Agent identificado
   (`comum.py`). Não reduza a pausa e não rode downloads em paralelo.
 - **Chisel (chisel.weirdgloop.org):** o `robots.txt` proíbe acesso automático. Não faça
