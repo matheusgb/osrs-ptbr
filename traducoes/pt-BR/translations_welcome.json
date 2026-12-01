@@ -734,5 +734,11 @@
   "Zanik's Theme": "Zanik's Theme",
   "Zaros Zeitgeist": "Zaros Zeitgeist",
   "Zogre Dance": "Zogre Dance",
-  "Zombie Invasion": "Zombie Invasion"
+  "Zombie Invasion": "Zombie Invasion",
+  "Important: Update your password & MFA now if you login via a Jagex Account and have not changed it since Nov 28.": "Importante: atualize sua senha e o MFA agora se você entra com uma Jagex Account e não os trocou desde 28 de nov.",
+  "Combat Lvl: [number]": "Nível de Combate: [number]",
+  "Time Played: [number] day, [number] hours": "Tempo jogado: [number] dia, [number] horas",
+  "Time Played: [number] days, [number] hours": "Tempo jogado: [number] dias, [number] horas",
+  "From [player]:": "De [player]:",
+  "Name: [player]": "Nome: [player]"
 }

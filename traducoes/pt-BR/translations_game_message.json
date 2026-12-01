@@ -25320,5 +25320,18 @@
   "You operate the hopper. The grain slides down the chute.": "Você aciona o funil. O grão desce pela calha.",
   "You pick a cabbage.": "Você colhe um repolho.",
   "You pick an onion.": "Você colhe uma cebola.",
-  "You pick some grain.": "Você colhe um pouco de grão."
+  "You pick some grain.": "Você colhe um pouco de grão.",
+  "...and slightly dizzy too.": "...e um pouco tonto também.",
+  "@mes_hl_red@As you weren't chopping near the event when it started, you aren't eligible for full rewards.": "@mes_hl_red@Como você não estava cortando perto do evento quando ele começou, não tem direito às recompensas completas.",
+  "@mes_hl_red@The sapling withers due to lack of nutrients.": "@mes_hl_red@A mudinha murcha devido à falta de nutrientes.",
+  "Did you know? On mobile you can enable a loot tracker which displays values of your drops while you play.": "Sabia? No celular você pode ativar um loot tracker que mostra o valor dos seus drops enquanto você joga.",
+  "It seems to like it. You estimate the nutritional value of the mulch to be @mes_hl_blu@[number]%.": "Parece gostar. Você estima que o valor nutricional do composto seja de @mes_hl_blu@[number]%.",
+  "It seems to love it! You estimate the nutritional value of the mulch to be @mes_hl_blu@[number]%.": "Parece adorar! Você estima que o valor nutricional do composto seja de @mes_hl_blu@[number]%.",
+  "The sapling seems to love @mes_hl_blu@[droppings/green leaves/rotting leaves/splintered bark/wild mushrooms] as the @mes_hl_blu@[first/second/third] ingredient.": "A mudinha parece adorar @mes_hl_blu@[droppings/green leaves/rotting leaves/splintered bark/wild mushrooms] como @mes_hl_blu@[primeiro/segundo/terceiro] ingrediente.",
+  "You create some mulch using [droppings/green leaves/rotting leaves/splintered bark/wild mushrooms] as the [first/second/third] ingredient.": "Você cria um composto usando [droppings/green leaves/rotting leaves/splintered bark/wild mushrooms] como [primeiro/segundo/terceiro] ingrediente.",
+  "You need a Firemaking level of 15 to burn Oak logs.": "Você precisa de nível 15 de Firemaking para queimar Oak logs.",
+  "You prune the entling.": "Você poda o entling.",
+  "Login notifications for [player] are now hidden.": "As notificações de login de [player] agora estão ocultas.",
+  "Login notifications for [player] are now shown.": "As notificações de login de [player] agora estão visíveis.",
+  "[player] has logged in.": "[player] entrou no jogo."
 }
